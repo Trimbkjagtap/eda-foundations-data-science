@@ -199,11 +199,6 @@ Complete references available in `Chapter.md` and individual notebooks.
 
 ---
 
-## 📝 License
-
-MIT License - Feel free to use this educational material with attribution.
-
----
 
 ## 👤 Contact
 
